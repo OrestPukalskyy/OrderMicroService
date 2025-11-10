@@ -1,0 +1,35 @@
+services:
+  ordermicroservice:
+    image: ${DOCKER_REGISTRY-}ordermicroservice
+    build:
+      context: .
+      dockerfile: OrderMicroService/Dockerfile
+    ports: 
+      - "5000:5000"
+      -  "5001:5001"   
+ 
+  orderDB:
+     image: postgres:latest
+     environment:
+        - POSTGRES_DB=orders
+        - POSTGRES_USER=postgres
+        - POSTGRES_PASSWORD=postgres   
+    
+     ports:
+     - 5432:5432
+
+  order-mq: 
+    image: rabbitmq:management
+    container_name: rabbitmq.container
+    hostname: order-mq
+    volumes:
+       - ./.containers/queue/data/:/var/lib/rabbitmq
+       - ./.containers/queue/log/:/var/log/rabbitmq
+    environment:
+       RABBITMQ_DEFAULT_USER: guest
+       RABBITMQ_DEFAULT_PASS: guest    
+  
+  
+
+  
+

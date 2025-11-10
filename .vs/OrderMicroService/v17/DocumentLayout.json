@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\orepuk\\source\\repos\\ordermicroservice\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|c:\\users\\orepuk\\source\\repos\\ordermicroservice\\ordermicroservice\\ordermodelendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|solutionrelative:ordermicroservice\\ordermodelendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|c:\\users\\orepuk\\source\\repos\\ordermicroservice\\ordermicroservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|solutionrelative:ordermicroservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|c:\\users\\orepuk\\source\\repos\\ordermicroservice\\ordermicroservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|solutionrelative:ordermicroservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|c:\\users\\orepuk\\source\\repos\\ordermicroservice\\ordermicroservice\\contracts\\ordercreatedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|solutionrelative:ordermicroservice\\contracts\\ordercreatedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|c:\\users\\orepuk\\source\\repos\\ordermicroservice\\ordermicroservice\\migrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920584E0-CBCB-488D-8BF5-311C6A42E02D}|OrderMicroService\\OrderMicroService.csproj|solutionrelative:ordermicroservice\\migrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwBcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-11-07T13:44:23.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\Program.cs",
+              "RelativeDocumentMoniker": "OrderMicroService\\Program.cs",
+              "ToolTip": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\Program.cs",
+              "RelativeToolTip": "OrderMicroService\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwBYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:59:43.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MigrationService.cs",
+              "DocumentMoniker": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\MigrationService.cs",
+              "RelativeDocumentMoniker": "OrderMicroService\\MigrationService.cs",
+              "ToolTip": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\MigrationService.cs",
+              "RelativeToolTip": "OrderMicroService\\MigrationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:25:05.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderModelEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\OrderModelEndpoints.cs",
+              "RelativeDocumentMoniker": "OrderMicroService\\OrderModelEndpoints.cs",
+              "ToolTip": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\OrderModelEndpoints.cs",
+              "RelativeToolTip": "OrderMicroService\\OrderModelEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:58:22.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderCreatedMessage.cs",
+              "DocumentMoniker": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\Contracts\\OrderCreatedMessage.cs",
+              "RelativeDocumentMoniker": "OrderMicroService\\Contracts\\OrderCreatedMessage.cs",
+              "ToolTip": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\Contracts\\OrderCreatedMessage.cs",
+              "RelativeToolTip": "OrderMicroService\\Contracts\\OrderCreatedMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T13:17:19.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\Dockerfile",
+              "RelativeDocumentMoniker": "OrderMicroService\\Dockerfile",
+              "ToolTip": "C:\\Users\\orepuk\\source\\repos\\OrderMicroService\\OrderMicroService\\Dockerfile",
+              "RelativeToolTip": "OrderMicroService\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-07T13:44:18.386Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

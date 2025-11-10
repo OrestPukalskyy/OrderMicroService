@@ -1,0 +1,3 @@
+VHOST: /
+QUEUE: background-worker-service
+INDEX: v2
